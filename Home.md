@@ -4,6 +4,8 @@ _In this repository, I want to explore my ideas in Deep RL and also implement so
 
 ***
 
+#### Goals : [OKRs](/arjun-krishna/baselines/wiki/OKRs)
+
 ### Updates 
  
 * [09/07/2018] Planning on working on implementing the C51 algorithm (Distributional Q Learning)
